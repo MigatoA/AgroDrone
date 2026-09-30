@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "dev:local": "vite --host",
     "build": "vite build",
     "preview": "vite preview",
     "setup": "python -m pip install -r requirements.txt && npm install"
