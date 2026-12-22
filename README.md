@@ -1,33 +1,88 @@
-# 🚁 AgroDrone - Sistema de Riego Autónomo
+<div align="center">
+  <img src="public/icon-512.png" alt="AgroDrone logo" width="140" />
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)](https://reactjs.org/)
-[![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+  # AgroDrone
 
-> Proyecto desarrollado por el equipo **ACEIS** (Asociación Centro de Estudios de Ingeniería de Sistemas) de la **Universidad Popular del Cesar**.
->
-> Este trabajo fue creado para competir en el evento **20CCC Cartagena 2026**, que se realizará del **12 al 14 de agosto de 2026**.
+  **Plataforma autónoma de riego de precisión con telemetría en tiempo real y PWA**
 
-Sistema completo de riego agrícola autónomo que combina **AgroDrone**, un hexacóptero de diseño propio construido específicamente para este proyecto, con sensores de humedad del suelo, procesamiento de datos en tiempo real y una interfaz web progresiva (PWA) para monitoreo y control remoto.
+  Sistema de riego agrícola inteligente que integra un hexacóptero diseñado desde cero, sensores de humedad del suelo, datos satelitales NASA SMAP y una Progressive Web App para monitoreo y control remoto en tiempo real.
 
-## 🌟 Características Principales
+  > 🏛️ **Presentado en el 20.° Congreso Colombiano de Computación (20CCC 2026)** de la **Sociedad Colombiana de Computación (SCo2)**, en Cartagena de Indias (Escuela Naval de Cadetes "Almirante Padilla").  
+  > **Ponencia:** *AgroDrone: Autonomous Precision Irrigation Platform with Real-Time Telemetry and PWA* — [Certificado](certificado-20CCC-ponencia-agrodrone.pdf) · [Verificación oficial](https://miembros.sco2.org/certificados/PUB-EWJM1R5VSX)
 
-- **🛰️ Monitoreo en Tiempo Real**: Sensores de humedad conectados vía UDP con actualización continua
-- **🤖 Control Autónomo**: Dron que responde automáticamente a niveles críticos de humedad
-- **📱 Interfaz Web Moderna**: PWA responsive con mapas interactivos y telemetría en vivo
-- **🔄 Comunicación Bidireccional**: WebSocket para comandos en tiempo real desde la interfaz
-- **📊 Visualización Avanzada**: Mapas con zonas de cultivo, niveles de humedad y estado del dron
-- **🌍 Datos Satelitales**: Integración opcional con datos SMAP de la NASA
-- **🎯 Lógica Difusa**: Sistema inteligente de toma de decisiones para riego
+  [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+  [![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+  [![React](https://img.shields.io/badge/React-19-20232A?logo=react&logoColor=61DAFB)](https://react.dev/)
+  [![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)](https://vitejs.dev/)
+  [![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+  [![Webots](https://img.shields.io/badge/Webots-R2023b%2B-E53935?logo=cyberbotics&logoColor=white)](https://cyberbotics.com/)
+  [![PWA](https://img.shields.io/badge/PWA-Ready-5A0FC8?logo=pwa&logoColor=white)](https://web.dev/progressive-web-apps/)
+  [![NASA SMAP](https://img.shields.io/badge/NASA-SMAP-0B3D91?logo=nasa&logoColor=white)](https://smap.jpl.nasa.gov/)
 
-## 🏗️ Arquitectura del Sistema
+</div>
 
-```
+---
+
+## Presentación académica
+
+<div align="center">
+
+**20.° Congreso Colombiano de Computación (20CCC 2026)**  
+*Sociedad Colombiana de Computación (SCo2)*
+
+📍 Cartagena de Indias, Colombia — Escuela Naval de Cadetes "Almirante Padilla"
+
+</div>
+
+AgroDrone fue presentado en el **20.° Congreso Colombiano de Computación 2026** de la **Sociedad Colombiana de Computación (SCo2)**, realizado en **Cartagena de Indias** en la **Escuela Naval de Cadetes Almirante Padilla**.
+
+- **Ponencia:** *AgroDrone: Autonomous Precision Irrigation Platform with Real-Time Telemetry and PWA*
+- **Certificado de participación:** [Ver PDF](certificado-20CCC-ponencia-agrodrone.pdf)
+- **Verificación oficial:** [miembros.sco2.org/certificados/PUB-EWJM1R5VSX](https://miembros.sco2.org/certificados/PUB-EWJM1R5VSX)
+
+> Este hito respalda la validación académica del proyecto en un espacio nacional de divulgación científica en computación.
+
+---
+
+## Vista previa
+
+<div align="center">
+  <img src="public/agrodron_dashboard.png" alt="Dashboard de AgroDrone - PWA" width="100%" />
+  <p><em>Dashboard de la PWA con telemetría en tiempo real, mapa de zonas y control de misión.</em></p>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="public/webots_simulation.png" alt="Simulación de AgroDrone en Webots" width="100%" />
+  <p><em>Simulación del hexacóptero AgroDrone en el entorno Webots.</em></p>
+</div>
+
+---
+
+## Descripción
+
+**AgroDrone** es una solución de agricultura de precisión que combina simulación robótica, IoT y una interfaz web moderna para automatizar decisiones de riego. El sistema recolecta lecturas de humedad del suelo (simuladas o provenientes de datos satelitales NASA SMAP), las fusiona con la telemetría del dron en un bridge UDP/WebSocket y las presenta en una PWA que permite monitorear zonas de cultivo y enviar comandos de misión en tiempo real.
+
+El proyecto fue desarrollado por el equipo **ACEIS** (Asociación Centro de Estudios de Ingeniería de Sistemas) de la **Universidad Popular del Cesar**.
+
+## Características principales
+
+- **Telemetría en tiempo real:** actualización continua del estado del dron y de las zonas de cultivo.
+- **Control autónomo de riego:** activación de misión basada en lógica difusa sobre niveles de humedad.
+- **PWA responsive:** interfaz instalable, optimizada para escritorio y móvil.
+- **Comunicación bidireccional:** comandos de misión desde la web hacia el controlador del dron.
+- **Visualización geoespacial:** mapa interactivo con zonas, estados y niveles de humedad.
+- **Integración satelital:** soporte para datos reales de humedad del suelo con **NASA SMAP** y fallback simulado.
+- **Simulación robótica:** entorno en **Webots** con un hexacóptero agrícola diseñado para el proyecto.
+
+## Arquitectura del sistema
+
+```text
 ┌─────────────────┐                                   ┌──────────────────┐    WebSocket (8765)      ┌──────────────┐
 │  sensor_nasa.py │ ── UDP 5005 (lectura de suelo) ─► │  udp_websocket   │ ◄──────────────────────► │     PWA      │
 │                 │                                   │    _bridge.py    │   (snapshot agregado     │  (Frontend)  │
-└─────────────────┘                                   │  (agregador con  │   + comandos de mision)  └──────────────┘
+└─────────────────┘                                   │  (agregador con  │   + comandos de misión)  └──────────────┘
                                                       │     estado)      │
 ┌─────────────────┐                                   │                  │
 │ agrodrone_      │ ── UDP 5005 (drone_telemetry) ──► │                  │
@@ -40,422 +95,186 @@ Sistema completo de riego agrícola autónomo que combina **AgroDrone**, un hexa
 └─────────────────────────────────────────────────────────────────────────┘
 ```
 
-El bridge fusiona ambas fuentes (humedad de suelo + telemetría real del dron) en
-un único snapshot `telemetry_update` (ver `docs/TELEMETRY.md`), y reenvía los
-comandos de misión que la PWA envía por WebSocket (`start_mission`,
-`stop_mission`, `emergency_stop`, `request_status`) hacia el controlador por UDP.
+El bridge fusiona ambas fuentes (humedad de suelo + telemetría real del dron) en un único snapshot `telemetry_update` (ver [`docs/TELEMETRY.md`](docs/TELEMETRY.md)) y reenvía los comandos de misión enviados por la PWA (`start_mission`, `stop_mission`, `emergency_stop`, `request_status`) al controlador por UDP.
 
-### Componentes del Sistema
+## Stack tecnológico
 
-| Componente | Tecnología | Función |
-|------------|------------|---------|
-| **Frontend PWA** | React + TypeScript + Vite | Interfaz de usuario y control |
-| **Bridge UDP-WebSocket** | Python + WebSockets | Puente de comunicación |
-| **Simulador de Sensores** | Python | Datos de humedad simulados |
-| **Sensor NASA SMAP** | Python + EarthAccess | Datos satelitales reales |
-| **Controlador AgroDrone (Webots)** | Python + Webots API | Control del dron físico en simulación |
+| Capa | Tecnologías |
+|------|-------------|
+| **Frontend** | React 19, TypeScript, Vite 8, Bootstrap 5, React Bootstrap, Lucide React |
+| **PWA** | Vite Plugin PWA, Web Manifest, Service Worker |
+| **Backend / Bridge** | Python 3.8+, WebSockets, UDP sockets, asyncio |
+| **Datos satelitales** | NASA SMAP, EarthAccess, h5py, NumPy |
+| **Simulación** | Webots R2023b+, controlador Python para hexacóptero |
+| **Seguridad / Dev** | TLS local con mkcert, variables de entorno, token compartido opcional |
 
-## 🛠️ Tecnologías Utilizadas
+## Estructura del proyecto
 
-### Frontend
-- **React 19** - Framework UI moderno
-- **TypeScript** - Tipado estático
-- **Vite** - Build tool ultrarrápido
-- **Bootstrap 5** - Framework CSS responsive
-- **Lucide React** - Iconos modernos
+```text
+AgroDrone/
+├── public/                         # Íconos y assets estáticos de la PWA
+├── scripts/                        # Bridge, sensores y utilidades Python
+│   ├── udp_websocket_bridge.py     # Puente UDP ↔ WebSocket
+│   ├── sensor_nasa.py              # Ingesta de datos NASA SMAP / fallback simulado
+│   ├── sensor_mock.py              # Sensor simulado
+│   ├── set_earthdata_token.py      # Registro seguro del token Earthdata
+│   └── measure_bridge_latency.py   # Medición de latencia UDP → WebSocket
+├── src/                            # Frontend React + TypeScript
+│   ├── components/                 # UI (telemetría, mapa, control de misión, etc.)
+│   ├── contexts/                   # Estado global de telemetría
+│   ├── hooks/                      # Hooks de consumo de datos
+│   ├── lib/                        # Cliente WS, comandos y utilidades
+│   └── styles/                     # Estilos globales
+├── webots/                         # Simulación robótica
+│   ├── controllers/                # Controladores del dron
+│   └── worlds/                     # Mundos Webots (AgroDrone2.wbt principal)
+├── docs/
+│   └── TELEMETRY.md                # Protocolo y formato de telemetría
+├── certificado-20CCC-ponencia-agrodrone.pdf
+├── package.json
+├── requirements.txt
+└── README.md
+```
 
-### Backend & Scripts
-- **Python 3.8+** - Scripts de simulación y puente
-- **WebSockets** - Comunicación bidireccional
-- **UDP Sockets** - Comunicación con sensores
-- **EarthAccess** - API de datos NASA
-
-### Simulación
-- **Webots** - Entorno de simulación robótica
-- **AgroDrone Hexacóptero** - Modelo de dron agrícola diseñado desde cero para este proyecto (6 motores, aspersores integrados)
-
-## 🚀 Instalación y Configuración
+## Inicio rápido
 
 ### Prerrequisitos
 
-- **Node.js** 20.19+ o 22.12+ y **npm** (requerido por Vite 8 / rolldown en package-lock.json)
-- **Python** 3.8+ con pip
-- **Webots** (opcional, para simulación completa)
+- **Node.js** 20.19+ o 22.12+
+- **Python** 3.8+
+- **Webots** R2023b+ *(opcional, para la simulación completa)*
 
-### 1. Clonar el Repositorio
-
-```bash
-git clone https://github.com/Fra46/Dron-Autonomo.git
-```
-
-### 2. Instalar Dependencias del Frontend
+### 1. Clonar e instalar dependencias
 
 ```bash
-# Instalar dependencias de Node.js
-npm install
-```
-
-### 3. Configurar Scripts Python
-
-```bash
-# Opción recomendada: instalar todo de una vez
+git clone https://github.com/MigatoA/AgroDrone.git
+cd AgroDrone
 npm run setup
 ```
 
-Esto instala las dependencias de Python y Node.js del proyecto en un solo paso.
+> `npm run setup` instala dependencias de Python (`requirements.txt`) y de Node.js en un solo paso.
 
-### 📖 Configuración de Credenciales NASA (Importante ⭐)
+### 2. Ejecutar el sistema
 
-Para usar **datos reales del satélite SMAP de NASA** con `scripts/sensor_nasa.py`,
-se debe guardar el token de Earthdata en el almacén seguro del sistema usando
-`keyring`.
+**Terminal 1 — Bridge UDP/WebSocket**
 
-1. Crea una cuenta y obtén tu token en:
-   https://urs.earthdata.nasa.gov/home
-
-2. Instala `keyring`:
-
-```powershell
-python -m pip install keyring
-```
-
-3. Guarda tu token en el keyring:
-
-```powershell
-python scripts/set_earthdata_token.py "TU_TOKEN_AQUI"
-```
-
-El script almacena el token en el servicio `earthdata` con usuario `token`.
-`python scripts/sensor_nasa.py` lo lee automáticamente del keyring.
-
-Si no configuras el token en el keyring o si la conexión remota a NASA falla,
-el sistema cae automáticamente a un fallback simulado sin interrumpir el flujo
-de telemetría.
-
-> ⚠️ Si `AGRODRONE_SHARED_TOKEN` / `VITE_SHARED_TOKEN` queda vacío, el bridge
-> aceptará conexiones sin autenticación. En ese caso el sistema queda abierto
-> a cualquier cliente que pueda conectarse al WebSocket o enviar paquetes UDP.
->
-> ⚠️ `VITE_SHARED_TOKEN` se inyecta en el bundle de Vite en build-time. Esto
-> significa que el valor es visible desde el navegador y no es un secreto seguro.
-> Para un despliegue real deberías usar autenticación en servidor/backend en vez
-> de confiar en un secreto del frontend.
-
-### 4. Configurar Webots
-
-1. Instalar [Webots R2023b+](https://cyberbotics.com/)
-2. Abrir el proyecto de Webots incluido en `webots/`
-3. Abrir el mundo final `webots/worlds/AgroDrone2.wbt`
-4. Seleccionar el robot **"AgroDrone Hexacopter"** y verificar que tenga asignado el controlador `webots/controllers/agrodrone_controller/agrodrone_controller.py`
-5. Iniciar la simulación para que el controlador envíe telemetría al bridge UDP/WebSocket
-
-> 📌 Nota: el mundo y controlador principales del proyecto son `AgroDrone2.wbt` y
-> `agrodrone_controller.py` — el hexacóptero AgroDrone diseñado desde cero para
-> esta versión. Los mundos/controladores anteriores (`AgroDrone.wbt` con
-> Mavic 2 Pro, `AgroDrone3.wbt` con Crazyflie, `mavic_controller.py`,
-> `crazyflie_controller.py`) se conservan en el repositorio como iteraciones
-> históricas del desarrollo, pero ya no son el setup recomendado para correr
-> el proyecto.
-
-## 📖 Uso
-
-### Inicio Rápido 🚀
-
-**Terminal 1 — Bridge UDP-WebSocket:**
 ```bash
 cd scripts
 python udp_websocket_bridge.py
 ```
 
-**Terminal 2 — Sensor de datos (fuente principal: NASA SMAP):**
+**Terminal 2 — Fuente de datos de humedad (NASA SMAP recomendado)**
+
 ```bash
-# Opción recomendada: datos reales del satélite NASA SMAP
-# Requiere token de Earthdata guardado en keyring — ver "Configuración de Credenciales NASA" arriba.
+cd scripts
 python sensor_nasa.py
 ```
 
-**Terminal 3 — Simulación del dron (Webots):**
-```bash
-# Abrir webots/worlds/AgroDrone2.wbt y verificar que el robot "AgroDrone
-# Hexacopter" tenga cargado agrodrone_controller.py como controlador.
-# Emite telemetría real (posición, batería estimada, estado de la máquina
-# de estados) de vuelta al bridge en el puerto 5005.
-```
+**Terminal 3 — Frontend (PWA)**
 
-**Terminal 4 — PWA Frontend:**
 ```bash
-# En la raíz del proyecto
 npm run dev -- --host
 ```
 
-> 📱 Para usar la PWA desde el teléfono, ejecuta `npm run dev -- --host` y abre
-> `http://<IP-del-PC>:3000` desde el navegador del dispositivo en la misma red.
+**Terminal 4 — Simulación del dron en Webots (opcional)**
 
-### Modos de Operación
+1. Abrir `webots/worlds/AgroDrone2.wbt`.
+2. Verificar que el robot **"AgroDrone Hexacopter"** use el controlador `agrodrone_controller.py`.
+3. Iniciar la simulación.
 
-| Modo | Comando | Datos | Velocidad | Requisitos |
-|------|---------|-------|-----------|-----------|
-| **NASA SMAP Real** (recomendado) | `sensor_nasa.py` | Satélite real, con fallback simulado integrado | 🐢 Lento (1a) | Token Earthdata en keyring |
-| **Simulación Completa** | Webots + `agrodrone_controller.py` | Física realista + telemetría real del dron | 🐢 Muy lento | Webots instalado |
+La PWA quedará disponible en `http://localhost:3000` (o en la IP local de tu equipo si usas `--host`).
 
-✅ **Nota:** Si `sensor_nasa.py` no tiene credenciales o falla la conexión remota, **automáticamente cambia a datos simulados** sin interrumpir el flujo de telemetría hacia la PWA.
+## Configuración de datos NASA SMAP
 
-## 📁 Estructura del Proyecto
+Para usar datos reales del satélite SMAP:
 
-```
-Dron-autonomo/
-├── 📁 src/
-│   ├── main.tsx               # Entry point (Vite)
-│   ├── App.tsx                # Componente raíz
-│   ├── components/            # Componentes React (TelemetryBar, MapContainer, ScorePanel, BigScoreSummary, MissionControl)
-│   ├── contexts/
-│   │   └── TelemetryContext.tsx
-│   ├── hooks/
-│   │   └── use-telemetry.ts
-│   ├── lib/                   # telemetry.ts, telemetrySocket.ts, commands.ts, uiUtils.ts
-│   └── styles/
-│       └── globals.css
-├── 📁 public/                 # Archivos estáticos e íconos PWA
-│   └── manifest.json
-├── 📁 scripts/                 # Scripts Python (backend/simulación)
-│   ├── sensor_mock.py
-│   ├── sensor_nasa.py
-│   ├── udp_websocket_bridge.py
-│   └── measure_bridge_latency.py   # Mide latencia real UDP → WebSocket
-├── 📁 docs/
-│   └── TELEMETRY.md           # Documentación detallada del protocolo de telemetría
-├── 📁 webots/
-│   ├── controllers/
-│   │   ├── agrodrone_controller/     # ⭐ Controlador principal (AgroDrone Hexacóptero)
-│   │   │   └── agrodrone_controller.py
-│   │   ├── mavic_controller/         # Iteración histórica (Mavic 2 Pro)
-│   │   │   └── mavic_controller.py
-│   │   └── crazyflie_controller/     # Iteración histórica (Crazyflie)
-│   │       └── crazyflie_controller.py
-│   └── worlds/
-│       ├── AgroDrone2.wbt     # ⭐ Mundo principal (AgroDrone Hexacóptero)
-│       ├── AgroDrone.wbt      # Iteración histórica (Mavic 2 Pro)
-│       └── AgroDrone3.wbt     # Iteración histórica (Crazyflie)
-├── index.html
-├── package.json
-├── vite.config.ts
-├── tsconfig.json
-└── README.md
+1. Crea una cuenta y genera un token en [NASA Earthdata](https://urs.earthdata.nasa.gov/home).
+2. Instala `keyring` (si no está disponible):
+   ```bash
+   python -m pip install keyring
+   ```
+3. Guarda el token de forma segura:
+   ```bash
+   python scripts/set_earthdata_token.py "TU_TOKEN_AQUI"
+   ```
+
+El token se almacena en el servicio `earthdata` (usuario `token`) y `sensor_nasa.py` lo lee automáticamente. Si no hay credenciales o falla la conexión remota, el sistema usa un **fallback simulado** sin interrumpir la telemetría.
+
+## Puertos y comunicación
+
+| Servicio | Puerto | Protocolo | Descripción |
+|----------|--------|-----------|-------------|
+| Frontend PWA | `3000` | HTTP/HTTPS | Interfaz web |
+| Bridge ↔ PWA | `8765` | WebSocket / WSS | Telemetría y comandos |
+| Sensores / Dron → Bridge | `5005` | UDP | Entrada de lecturas y telemetría |
+| Bridge → Controlador | `5006` | UDP | Reenvío de lecturas y comandos |
+| Webots (opcional) | `1999` | TCP | Entorno de simulación |
+
+> Los puertos UDP `5005` y `5006` se separan intencionalmente para evitar conflictos de bind entre el bridge y el controlador.
+
+## Comandos de misión
+
+| Comando | Acción |
+|---------|--------|
+| `start_mission` | Inicia la misión hacia la zona objetivo |
+| `stop_mission` | Detiene la misión y ordena retorno a base |
+| `emergency_stop` | Fuerza un descenso seguro inmediato |
+| `request_status` | Solicita sincronización inmediata del estado |
+
+## Lógica de decisión de riego
+
+El controlador implementa una activación basada en lógica difusa (ecuaciones del paper): se dispara una misión cuando la pertenencia combinada de humedad seca/muy seca supera el umbral configurado.
+
+```text
+μ_dry(h) + μ_very_dry(h) > θ
 ```
 
-## 🎮 Scripts Disponibles
+- `θ` actual de implementación: `0.35` (configurado en `scripts/humidity_thresholds.py` para activar riego preventivo).
+- La escala de color LV0–LV5 de la interfaz es independiente y se usa solo para visualización.
 
-### Scripts Python
-
-| Script | Comando | Descripción |
-|--------|---------|-------------|
-| `sensor_nasa.py` | `python sensor_nasa.py` | Descarga datos reales NASA SMAP |
-| `udp_websocket_bridge.py` | `python udp_websocket_bridge.py` | Puente UDP ↔ WebSocket |
-| `agrodrone_controller.py` | (asignado como controlador en Webots) | Controlador principal del dron Webots (AgroDrone Hexacóptero) |
-| `measure_bridge_latency.py` | `python measure_bridge_latency.py --samples 300` | Mide la latencia real extremo a extremo UDP → WebSocket (requiere el bridge corriendo) |
-
-> Los controladores `mavic_controller.py` y `crazyflie_controller.py` siguen en el repo como iteraciones históricas, pero no son el controlador recomendado para correr el proyecto.
-
-### Scripts NPM
+## Scripts útiles
 
 | Comando | Descripción |
 |---------|-------------|
-| `npm run dev` | Inicia servidor de desarrollo |
-| `npm run build` | Construye para producción |
-| `npm run preview` | Vista previa de producción |
+| `npm run dev` | Inicia el frontend en modo desarrollo |
+| `npm run dev -- --host` | Expone el frontend en la red local |
+| `npm run build` | Genera build de producción |
+| `npm run preview` | Previsualiza el build |
+| `npm run setup` | Instala dependencias Python + Node |
+| `python scripts/udp_websocket_bridge.py` | Inicia el bridge |
+| `python scripts/sensor_nasa.py` | Inicia la fuente de datos NASA/fallback |
+| `python scripts/measure_bridge_latency.py --samples 300` | Mide latencia UDP → WebSocket |
 
-## 🔧 Configuración
+## Seguridad y despliegue
 
-### ⚠️ Nota de seguridad
+- El bridge y el canal UDP están pensados para **demo en red local controlada**.
+- Si `AGRODRONE_SHARED_TOKEN` / `VITE_SHARED_TOKEN` están vacíos, el bridge acepta conexiones sin autenticación.
+- `VITE_SHARED_TOKEN` se inyecta en el bundle del frontend (no debe tratarse como secreto real en producción).
+- Para un despliegue productivo se recomienda autenticación en backend, restricción de red/bind y TLS/WSS con certificados confiables.
+- El proyecto incluye soporte para desarrollo local con **mkcert** (ver configuración TLS en el repositorio/historial del proyecto).
 
-El puente UDP-WebSocket (`udp_websocket_bridge.py`) y el puerto de comandos
-del controlador (5006/UDP) escuchan en `0.0.0.0` **sin autenticación**.
-Cualquier dispositivo en la misma red puede enviar comandos de misión
-(`start_mission`, `emergency_stop`, etc.) al dron. Esto es aceptable para una
-demo en una red aislada/controlada, pero **no debe exponerse en una red
-abierta o en producción** sin agregar autenticación (token compartido, TLS
-con verificación de cliente, o restringir el bind a la IP del bridge).
+## Documentación
 
-### Variables de Entorno
+- [Protocolo de telemetría](docs/TELEMETRY.md)
+- [Certificado de ponencia (20CCC 2026)](certificado-20CCC-ponencia-agrodrone.pdf)
+- [Verificación oficial del certificado](https://miembros.sco2.org/certificados/PUB-EWJM1R5VSX)
 
-Crear archivo `.env.local`:
+## Equipo y créditos
 
-```env
-# Puerto del servidor de desarrollo
-VITE_PORT=3000
+Proyecto desarrollado por **ACEIS** (Asociación Centro de Estudios de Ingeniería de Sistemas) de la **Universidad Popular del Cesar**.
 
-# Configuración WebSocket (opcional, por defecto localhost:8765)
-VITE_WS_HOST=localhost
-VITE_WS_PORT=8765
-```
+**Agradecimientos:**
+- Universidad Popular del Cesar / ACEIS
+- Sociedad Colombiana de Computación (SCo2)
+- NASA SMAP / Earthdata
+- Cyberbotics (Webots)
 
-## 🔐 Configuración TLS / WSS para el teléfono
+## Licencia
 
-Para que la PWA funcione desde el móvil con `https://` y `wss://`, el bridge debe usar un certificado TLS válido para la IP local del PC, y el teléfono debe confiar en la CA mkcert.
-
-### 1. Generar el certificado mkcert
-
-Desde la raíz del proyecto:
-
-```powershell
-mkcert -install
-mkcert localhost 127.0.0.1 192.168.x.y
-```
-
-Reemplaza `192.168.x.y` con la IP local de tu PC en la red Wi-Fi.
-
-Esto genera archivos del tipo:
-
-- `127.0.0.1+2.pem`
-- `127.0.0.1+2-key.pem`
-
-Asegúrate de que el bridge use el par correcto y no el antiguo `cert.pem`/`key.pem`.
-
-### 2. Copiar el certificado correcto al repo
-
-Coloca el par generado en la raíz del proyecto:
-
-- `cert.pem` (o `127.0.0.1+2.pem`)
-- `key.pem` (o `127.0.0.1+2-key.pem`)
-
-El bridge detecta automáticamente el certificado que contiene la IP local activa.
-
-### 3. Instalar la CA mkcert en el móvil
-
-El certificado raíz de mkcert está en tu PC:
-
-- `rootCA.pem`
-
-#### En Android
-
-1. Copia `rootCA.pem` al teléfono.
-2. Abre el archivo en el teléfono.
-3. Instálalo como certificado de usuario desde `Ajustes > Seguridad > Certificados`.
-4. Reinicia el navegador.
-
-> Si usas Chrome y sigues teniendo problemas, prueba con Firefox o Brave.
-
-#### En iOS
-
-1. Abre `rootCA.pem` en Safari.
-2. Instala el perfil que se descarga.
-3. Ve a `Ajustes > General > VPN y gestión de dispositivos`.
-4. Confía en el certificado instalado.
-
-### 4. Verificar en el teléfono
-
-Abre desde el móvil:
-
-```text
-https://192.168.1.12:3000
-```
-
-Si el sitio carga sin advertencias, la PWA podrá establecer `wss://192.168.1.12:8765` correctamente.
-
-> Si el teléfono muestra una advertencia de certificado inseguro, la causa está en la confianza TLS del certificado raíz mkcert.
-
-### 5. Solucionar problemas rápidos
-
-- Asegúrate de que el bridge está corriendo y escucha en `0.0.0.0:8765`.
-- Verifica que tu teléfono y el PC estén en la misma red Wi-Fi.
-- Si el teléfono no reconoce `192.168.1.12`, revisa la IP local con `ipconfig`.
-
-### Nota
-
-No uses certificados autofirmados no confiables en el móvil: el flujo correcto para esta demo es generar un certificado mkcert y confiar en la CA mkcert en el dispositivo.
-
-### Puertos Utilizados
-
-| Servicio | Puerto | Protocolo | Dirección |
-|----------|--------|-----------|-----------|
-| Frontend PWA | 3000 | HTTP | — |
-| Puente WebSocket | 8765 | WebSocket | Bridge ↔ PWA |
-| Bridge — entrada de telemetría | 5005 | UDP | Sensores de suelo → Bridge, Dron → Bridge |
-| Bridge — salida al controlador | 5006 | UDP | Bridge → `agrodrone_controller.py` (lecturas reenviadas + comandos de misión) |
-| Webots (opcional) | 1999 | TCP | — |
-
-> ⚠️ Importante: 5005 y 5006 son puertos distintos a propósito. Si ambos procesos
-> (`udp_websocket_bridge.py` y `agrodrone_controller.py` en Webots) intentaran
-> escuchar en el mismo puerto UDP en la misma máquina, uno de los dos fallaría
-> al iniciar (`Address already in use`).
-
-## 🎯 Estados del Sistema
-
-### Estados del Dron
-
-| Estado | Descripción |
-|--------|-------------|
-| `idle` | En tierra, esperando órdenes |
-| `ascenso` | Subiendo a altura de crucero |
-| `navegando` | Viajando a zona objetivo |
-| `regando` | Aplicando riego en zona |
-| `retorno` | Regresando a base |
-| `descenso` | Aterrizando |
-
-### Comandos de Misión
-
-Implementados exactamente como se describen en el paper (sección 2.4), enviados
-por la PWA vía WebSocket y reenviados por el bridge al controlador por UDP:
-
-| Comando | Botón en la PWA | Efecto |
-|---------|-----------------|--------|
-| `start_mission` | "Iniciar misión a \<zona\>" | `idle → ascenso`, con zona objetivo asignada |
-| `stop_mission` | "Detener Misión" | Detiene la misión activa y ordena retorno a base |
-| `emergency_stop` | "Parada de emergencia" | Transición inmediata a descenso seguro |
-| `request_status` | "Sincronizar estado" | Solicita sincronización inmediata de telemetría |
-
-### Lógica Difusa de Activación de Riego
-
-Implementada en `agrodrone_controller.py` exactamente como en las ecuaciones
-(1)-(3) del paper: se activa una misión cuando `μ_dry(h) + μ_very_dry(h) > θ`,
-con `θ = 0.35` en la implementación actual (el paper, Tabla 2, especifica
-`θ = 0.65`; se redujo para activar riego preventivo en niveles de humedad
-medios — ver comentario en `scripts/humidity_thresholds.py`, fuente compartida
-de este umbral entre el controlador y el resto del sistema).
-
-### Niveles de Humedad (color de interfaz)
-
-Nota: esta escala LV0-LV5 es solo para la visualización de color en la PWA
-(no es el mismo umbral que la lógica difusa de activación de riego, arriba).
-
-| Nivel | Rango | Estado | Color | Acción |
-|-------|-------|--------|-------|--------|
-| LV0 | 0-25% | Crítico | 🔴 Rojo | Riego urgente |
-| LV1 | 25-40% | Bajo | 🟠 Naranja | Riego necesario |
-| LV2 | 40-55% | Moderado | 🟡 Amarillo | Monitorear |
-| LV3 | 55-70% | Óptimo | 🟢 Verde | OK |
-| LV4 | 70-85% | Alto | 🔵 Cyan | OK |
-| LV5 | 85-100% | Saturado | 🟣 Púrpura | Exceso |
-
-## 🤝 Contribución
-
-
-1. Fork el proyecto
-2. Crea una rama para tu feature (`git checkout -b feature/AmazingFeature`)
-3. Commit tus cambios (`git commit -m 'Add some AmazingFeature'`)
-4. Push a la rama (`git push origin feature/AmazingFeature`)
-5. Abre un Pull Request
-
-### Guías de Desarrollo
-
-- Usar TypeScript para todo el código nuevo
-- Seguir convenciones de nomenclatura camelCase
-- Mantener cobertura de tipos > 90%
-- Documentar funciones complejas
-- Usar ESLint y Prettier
-
-## 📄 Licencia
-
-Este proyecto está bajo la Licencia MIT - ver el archivo [LICENSE](LICENSE) para más detalles.
-
-## 🙏 Agradecimientos
-
-- **ACEIS** - Asociación Centro de Estudios de Ingeniería de Sistemas, Universidad Popular del Cesar
-- **Universidad Popular del Cesar** - Institución educativa
-- **NASA SMAP** - Datos satelitales de humedad del suelo
-- **DJI / Bitcraze** - Modelos Mavic 2 Pro y Crazyflie usados como referencia en iteraciones previas del proyecto, antes del diseño propio de AgroDrone
-- **Cyberbotics** - Webots simulation software
+Distribuido bajo la licencia [MIT](LICENSE).
 
 ---
 
-⭐ **Si este proyecto te resulta útil, ¡dale una estrella!**
+<div align="center">
+  Hecho con enfoque en agricultura de precisión, simulación robótica y sistemas en tiempo real.
+</div>
